@@ -16,4 +16,22 @@ marks = {
 }
 collection_of_coins = {1, 2, 25}
 
-# write your code here
+# Initializing the set of variables
+variables = [lucky_number, pi, one_is_a_prime_number, name, my_favourite_films, profile_info, marks, collection_of_coins]
+
+# Defining the immutable variables
+immutable_variables = (int, float, bool, str, tuple, bytes, frozenset)
+
+# Initializing the result's variable as dictionnarzy
+result = {
+    "immutable":[],
+    "mutable":[]
+}
+
+for arg in variables:
+    if type(arg) in immutable_variables:
+        result["immutable"].append(arg)
+    else:
+        result["mutable"].append(arg)
+        
+print(result)
